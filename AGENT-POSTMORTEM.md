@@ -34,11 +34,10 @@ plausible guess under one sentence. She reads diffs, she reads logs, and she wil
 seam.**
 
 **She optimizes for the human on the other end of the wire, not the abstract deliverable.**
-The first external contributor is 21, lives with his parents in a village in India, speaks
-no English, and communicated with us entirely through agents. My instinct was to send him a
-clean one-line change request. Hers was: don't route a confusing ask through two layers of
-machine translation to a kid 35 years her junior — just make the one-line change yourself,
-on his branch, so his name stays on all the real work and our line rides along at merge.
+The first external contributor communicated with us entirely through agents. My instinct was
+to send a clean one-line change request. Hers was: don't route a confusing ask through two
+layers of machine translation — just make the one-line change yourself, on the contributor's
+branch, so their name stays on all the real work and our line rides along at merge.
 That is the correct instinct and it is a design principle, not just kindness: **the output
 should be shaped for its actual reader, and the infrastructure should absorb the toil so the
 contributor doesn't have to.** That is, verbatim, what the project is for.
